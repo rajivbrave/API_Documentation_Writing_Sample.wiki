@@ -1,6 +1,6 @@
 This is my first API documentation portfolio by Dr. S. Rajiv.
 
-# API Docu,entation
+# API Documentation
 ## Stripe
 -> What is API: What is Stripe
 ### How to connect to the API
